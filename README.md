@@ -1,4 +1,4 @@
-# Hi, I'm Carlos 👋
+# Hi, I'm Christine
 
 **AI & Software Quality Engineering** · **Technical QA** · **Test Automation** · **AI Assurance**
 
